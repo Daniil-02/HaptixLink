@@ -1,0 +1,80 @@
+END-USER LICENSE AGREEMENT (EULA) — HaptixLink
+Version 1.0
+Copyright (c) 2026 Daniil Litvynov (Daniil-02). All rights reserved.
+
+=======================================================================
+TRADEMARK DISCLAIMER
+=======================================================================
+Unofficial third-party utility. Not affiliated with, endorsed, or
+sponsored by Sony Interactive Entertainment Inc. or Microsoft
+Corporation. PlayStation, DualSense, and DualShock are registered
+trademarks of Sony Interactive Entertainment Inc. Xbox is a registered
+trademark of Microsoft Corporation.
+
+=======================================================================
+1. GRANT OF LICENSE
+=======================================================================
+Subject to the terms and conditions of this End-User License Agreement
+("Agreement"), the licensor grants you ("Licensee") a limited,
+non-exclusive, non-transferable, revocable license to download, install,
+activate, and use HaptixLink ("Software") on up to two (2) personal PCs
+owned or controlled by you solely for your personal use. Each valid
+license key is restricted to two (2) machine activations. The licensor
+reserves the right to revoke any license key in the event of a payment
+refund, chargeback, fraud, or breach of this Agreement.
+
+=======================================================================
+2. RESTRICTIONS
+=======================================================================
+Except to the extent expressly permitted by applicable law or by the
+license terms governing included open-source libraries (including the
+GNU Lesser General Public License v3.0 for PySide6 / Qt 6), you may not:
+- sell, resell, rent, lease, lend, redistribute, or sublicense the
+  Software or any portion thereof;
+- reverse engineer, decompile, disassemble, or otherwise attempt to
+  derive the source code of proprietary components of the Software
+  (relinking or replacing dynamically linked LGPLv3 libraries and
+  debugging strictly for such modifications remain permitted under
+  LGPLv3);
+- remove, obscure, or alter any copyright, trademark, or legal notices
+  contained within the Software.
+
+=======================================================================
+3. EXTERNAL THIRD-PARTY UTILITIES
+=======================================================================
+HaptixLink is capable of operating as an independent client with
+optional external open-source tools (such as VIIPER and usbip-win2) that
+you may choose to download directly from their official GitHub
+repositories into your local user profile directory
+(%LocalAppData%\HaptixLink\deps\). These external tools are not
+bundled with HaptixLink and are governed solely by their
+respective open-source licenses as listed in THIRD_PARTY_LICENSES.txt.
+
+=======================================================================
+4. INTELLECTUAL PROPERTY
+=======================================================================
+Copyright (c) 2026 Daniil Litvynov (Daniil-02). All rights reserved.
+
+All title, ownership rights, and intellectual property rights in and to
+the proprietary portions of HaptixLink remain the exclusive property of
+its author. This Agreement does not grant you any rights to third-party
+trademarks or service marks.
+
+=======================================================================
+5. DISCLAIMER OF WARRANTY ("AS IS")
+=======================================================================
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+YOU ASSUME THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE
+SOFTWARE.
+
+=======================================================================
+6. LIMITATION OF LIABILITY
+=======================================================================
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, LOSS OF DATA,
+HARDWARE DAMAGE, OR INTERRUPTION OF USE) ARISING OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR INABILITY TO USE THE
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

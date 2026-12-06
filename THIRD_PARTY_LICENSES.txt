@@ -1,0 +1,79 @@
+THIRD-PARTY OPEN-SOURCE LICENSES — HaptixLink
+
+=======================================================================
+TRADEMARK NOTICE
+=======================================================================
+Unofficial third-party utility. Not affiliated with, endorsed, or
+sponsored by Sony Interactive Entertainment Inc. or Microsoft
+Corporation. PlayStation, DualSense, and DualShock are registered
+trademarks of Sony Interactive Entertainment Inc. Xbox is a registered
+trademark of Microsoft Corporation.
+
+=======================================================================
+1. PySide6 / shiboken6 / Qt 6 (Dynamically Linked — LGPLv3)
+=======================================================================
+License: GNU Lesser General Public License v3.0 (LGPLv3)
+Website: https://www.qt.io/
+Source Code:
+  - https://code.qt.io/cgit/pyside/pyside-setup.git/
+  - https://download.qt.io/official_releases/qt/
+License Text: https://www.gnu.org/licenses/lgpl-3.0.html
+
+LGPLv3 Compliance Notice (Dynamic Library Replacement):
+HaptixLink dynamically links against PySide6, shiboken6, and Qt 6 shared
+libraries (.dll) located in the open `_internal/PySide6` and
+`_internal/shiboken6` directories alongside `HaptixLink.exe`. In
+accordance with LGPLv3 Section 4(d), you may replace these DLL files
+with your own binary-compatible builds of Qt 6, shiboken6, and PySide6.
+
+=======================================================================
+2. Python Runtime & Standard Library Components
+=======================================================================
+- Python 3.11 Runtime (python311.dll, base_library.zip)
+  License: Python Software Foundation License Version 2 (PSF-2.0)
+  Website: https://www.python.org/
+  License Text: https://docs.python.org/3/license.html
+
+- OpenSSL 1.1 (libssl-1_1.dll, libcrypto-1_1.dll — bundled with Python)
+  License: OpenSSL License / Original SSLeay License (BSD-style)
+  Website: https://www.openssl.org/
+  License Text: https://www.openssl.org/source/license-openssl-ssleay.txt
+
+- libffi (libffi-8.dll — bundled with Python ctypes)
+  License: MIT License
+  Website: https://sourceware.org/libffi/
+  License Text: https://github.com/libffi/libffi/blob/master/LICENSE
+
+- PyInstaller Bootloader (Windows executable launcher)
+  License: GNU General Public License v2.0 with PyInstaller Bootloader
+  Exception (expressly permits distribution of commercial and
+  closed-source bundled applications without GPL copyleft propagation)
+  Website: https://pyinstaller.org/
+  License Text: https://pyinstaller.org/en/stable/license.html
+
+=======================================================================
+3. Kotlin Standard Library & Android SDK (Apache License 2.0)
+=======================================================================
+License: Apache License, Version 2.0
+Website: https://kotlinlang.org/ | https://developer.android.com/
+License Text: https://www.apache.org/licenses/LICENSE-2.0
+
+=======================================================================
+4. External User-Downloaded Utilities (NOT bundled in this distribution)
+=======================================================================
+The following independent open-source utilities are NOT included in the
+HaptixLink distribution. When explicitly requested by the user,
+HaptixLink downloads official releases directly from their GitHub
+repositories into `%LocalAppData%\HaptixLink\deps\` and interacts
+with them strictly as isolated external processes via localhost TCP or
+standard OS CLI interfaces:
+
+- VIIPER (Virtual USB Controller Server)
+  License: GNU General Public License v3.0 (GPL-3.0)
+  Official Repository: https://github.com/Alia5/VIIPER
+  License Text: https://www.gnu.org/licenses/gpl-3.0.html
+
+- usbip-win2 (Signed Windows USB/IP Virtual Host Controller Driver)
+  License: GNU General Public License v2.0 / v3.0 (GPL-2.0 / GPL-3.0)
+  Official Repository: https://github.com/vadimgrn/usbip-win2
+  License Text: https://www.gnu.org/licenses/gpl-3.0.html
