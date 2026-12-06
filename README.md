@@ -48,7 +48,7 @@ HaptixLink turns your Android smartphone into a low-latency wireless bridge for 
 ---
 
 ## Troubleshooting & Notes
-
+* **Release Verification:** `HaptixLink-Win64.zip` passes **[VirusTotal (0/62)](https://www.virustotal.com/gui/file/ad23b472b3e1fca901a25980db7506d96c4fab0809aa72e44b942e7d0fc7b022)** — SHA-256: `ad23b472b3e1fca901a25980db7506d96c4fab0809aa72e44b942e7d0fc7b022`.
 * **Windows SmartScreen Prompt:** HaptixLink is an independent utility without a commercial EV code-signing certificate. If Windows displays an *"Unknown publisher"* warning on first launch, click **More info → Run anyway**, or install via the official **itch.io Desktop App**.
 * **Screen-Off Stability (Xiaomi / MIUI / HyperOS):** When prompted on first bridge start, allow HaptixLink to ignore battery optimizations. On Xiaomi devices, also set *Battery saver* to **No restrictions** in App Info to prevent aggressive background throttling.
 * **Android 10 vs. Android 12+:** Android 10 devices must connect the DualSense via **USB-C OTG** cable (native Bluetooth DualSense kernel mapping was introduced in Android 12).
