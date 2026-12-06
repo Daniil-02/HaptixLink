@@ -57,3 +57,5 @@ Have a question or found a bug? Open an issue in the **[Issues](../../issues)** 
 
 * [End User License Agreement (EULA)](./EULA.txt)
 * [Third-Party Open Source Licenses](./THIRD_PARTY_LICENSES.txt)
+
+*Disclaimer: "PlayStation" and "DualSense" are registered trademarks or trademarks of Sony Interactive Entertainment Inc. HaptixLink is an independent third-party utility and is not affiliated with, endorsed, or sponsored by Sony Interactive Entertainment Inc.*
