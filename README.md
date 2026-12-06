@@ -9,6 +9,7 @@
 HaptixLink turns your Android smartphone into a low-latency wireless bridge for your DualSense controller—delivering full native DualSense haptics, adaptive trigger resistance, lightbar control, and live telemetry to your desktop PC **without requiring PC Bluetooth or a long USB cable across the room**.
 
 > **[Get HaptixLink v1.0.0 on itch.io ($4.99)](https://daniil-02.itch.io/haptixlink)**
+<img width="1075" height="764" alt="image" src="https://github.com/user-attachments/assets/151e971f-8705-42cf-b790-c72fee4ce127" />
 
 ---
 
