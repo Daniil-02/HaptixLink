@@ -3,6 +3,7 @@
 ![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-0078D6?logo=windows&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-10%2B%20Companion-3DDC84?logo=android&logoColor=white)
 ![Release](https://img.shields.io/badge/Release-v1.0.0-black)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-0%2F62%20Clean-2ea44f)](https://www.virustotal.com/gui/file/ad23b472b3e1fca901a25980db7506d96c4fab0809aa72e44b942e7d0fc7b022)
 
 **Native Sony DualSense™ Adaptive Triggers & Haptic Feedback over Wi-Fi (via Android USB-C OTG) or Direct PC Connection.**
 
